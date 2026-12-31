@@ -1,0 +1,12 @@
+Table 7: Social-Environment Heterogeneity in the Effects of XiangQin,,,,
+,Urban–rural,,Rice cultivation intensity,
+,(1),(2),(3),(4)
+Variables,Urban,Rural,Individualistic areas,Interdependent areas
+XQ,0.195**,0.105,0.175**,0.138
+,(0.082),(0.088),(0.077),(0.098)
+Controls,Yes,Yes,Yes,Yes
+Year FE,Yes,Yes,Yes,Yes
+Province FE,Yes,Yes,Yes,Yes
+Cluster by couple,Yes,Yes,Yes,Yes
+Observations,"15,092","13,401","18,589","9,761"
+R²,0.067,0.075,0.071,0.062

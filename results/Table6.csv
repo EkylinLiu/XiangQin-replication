@@ -1,0 +1,12 @@
+Table 6: Within-Household Heterogeneity in the Effects of XiangQin,,,,,,
+,Gender,,Finance,,Family size,
+,(1),(2),(3),(4),(5),(6)
+Variables,Female,Male,Responsible,Irresponsible,Large family,Small family
+XQ,0.269***,0.070,0.175*,0.159**,0.097,0.239***
+,(0.087),(0.079),(0.093),(0.071),(0.083),(0.083)
+Controls,Yes,Yes,Yes,Yes,Yes,Yes
+Year FE,Yes,Yes,Yes,Yes,Yes,Yes
+Province FE,Yes,Yes,Yes,Yes,Yes,Yes
+Cluster by couple,Yes,Yes,Yes,Yes,Yes,Yes
+Observations,"13,433","15,060","10,482","17,621","13,472","14,978"
+R²,0.059,0.063,0.070,0.071,0.080,0.068

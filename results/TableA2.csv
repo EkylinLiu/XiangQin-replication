@@ -1,0 +1,19 @@
+Table A2: Propensity-Score Matching Diagnostics,,
+,Before matching,After matching
+Panel A: Propensity-score diagnostics,,
+LR χ2,21.62,0.28
+Joint-test p-value,0.0014,0.9996
+Area under ROC curve,0.5803,–
+Observations,988,–
+Pseudo-R2,0.0205,0.0005
+Panel B: Matching and common support,,
+Matching method,–,Epanechnikov kernel
+Bandwidth,–,0.02
+Treated individuals on support,–,218/223
+Control individuals on support,–,765/765
+Total individuals on support,–,983
+Panel C: Overall covariate balance,,
+Mean standardized bias (%),11.38,1.41
+Median standardized bias (%),7.03,0.98
+Rubin’s B,34.57,5.08
+Rubin’s R,1.56,1.21

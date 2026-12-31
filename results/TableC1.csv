@@ -1,0 +1,12 @@
+Table C1: XiangQin and Premarital Cohabitation,,,
+,(1),(2),(3)
+Outcome,Any premarital cohabitation,Months of cohabitation,Months among cohabiters
+XQ,−0.106***,−1.36***,−3.61***
+,(0.008),(0.11),(0.57)
+Mean of dependent variable (XQ),0.097,0.55,6.22
+Mean of dependent variable (Non-XQ),0.281,2.63,9.90
+Controls,Yes,Yes,Yes
+Year FE,Yes,Yes,Yes
+Province FE,Yes,Yes,Yes
+Observations,"27,791","26,113","4,931"
+R²,0.172,0.069,0.048

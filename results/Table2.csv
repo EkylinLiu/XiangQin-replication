@@ -1,0 +1,28 @@
+Table 2: Baseline Regression Results,,,,
+,(1),(2),(3),(4)
+Variables,CESD-8,CESD-8,CESD-8,CESD-8
+Panel A: Baseline regressions,,,,
+XQ,0.302***,0.094**,0.285***,0.118**
+,(0.046),(0.046),(0.061),(0.057)
+Constant,5.310***,4.287***,5.317***,4.465***
+,(0.029),(0.136),(0.039),(0.161)
+Controls,No,Yes,No,Yes
+Year FE,No,No,Yes,Yes
+Province FE,No,No,Yes,Yes
+Cluster by couple,No,No,Yes,Yes
+Observations,"29,831","28,490","29,831","28,490"
+R²,0.001,0.113,0.032,0.141
+Panel B: 2SLS,,,,
+,(5),(6),(7),(8)
+,XQ (first stage),CESD-8,XQ (first stage),CESD-8
+XQ,,1.776***,,6.614*
+,,(0.351),,(3.505)
+Parental involvement,0.416***,,0.062***,
+,(0.021),,(0.022),
+Controls,No,No,Yes,Yes
+Year FE,Yes,Yes,Yes,Yes
+Province FE,Yes,Yes,Yes,Yes
+Cluster by couple,Yes,Yes,Yes,Yes
+SW Chi-sq,387.48,,7.89,
+SW F,387.00,,7.88,
+Observations,"28,930","28,930","27,691","27,691"

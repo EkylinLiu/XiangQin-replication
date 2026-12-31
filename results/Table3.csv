@@ -1,0 +1,13 @@
+Table 3: DID and PSM-DID Estimates around Marriage Entry,,,
+Variables,(1) DID,(2) DID,(3) PSM-DID
+Marriage,−0.663***,−0.625***,−0.542**
+,(0.194),(0.203),(0.231)
+Marriage × XQ,0.617**,0.686***,0.463**
+,(0.245),(0.251),(0.220)
+Constant,5.169***,4.107,1.797
+,(0.106),(2.790),(3.316)
+Controls,No,Yes,Yes
+Year FE,Yes,Yes,Yes
+Individual FE,Yes,Yes,Yes
+Observations,"3,145","2,878","2,829"
+R²,0.611,0.633,0.622

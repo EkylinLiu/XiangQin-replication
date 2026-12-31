@@ -1,0 +1,18 @@
+Table 1: Descriptive Statistics by Marriage Channel,,,,,,,
+,Full sample,,,XQ,,Non-XQ,
+Variables,Obs.,Mean,S.D.,Mean,S.D.,Mean,S.D.
+Panel A: Outcome and treatment,,,,,,,
+CESD-8,"29,831",5.437,3.908,5.612,4.053,5.310,3.793
+XQ,"29,831",0.423,0.494,–,–,–,–
+Panel B: Mechanism variables,,,,,,,
+Observable mismatch,"29,826",−0.001,0.497,−0.010,0.488,0.005,0.504
+Unobservable mismatch,"28,081",−0.004,0.529,0.024,0.539,−0.024,0.521
+Panel C: Individual characteristics,,,,,,,
+Female,"29,831",0.479,0.500,0.491,0.500,0.471,0.499
+Age,"29,829",44.223,14.433,48.194,14.570,41.309,13.614
+Urban,"29,266",0.530,0.499,0.462,0.499,0.579,0.494
+Health condition,"29,828",2.906,1.165,3.004,1.224,2.834,1.115
+High school or above,"29,831",0.342,0.474,0.235,0.424,0.420,0.494
+Currently working,"29,820",0.779,0.415,0.773,0.419,0.783,0.412
+Income level,"29,096",2.790,1.045,2.809,1.095,2.776,1.007
+Social status,"29,763",2.949,1.064,3.045,1.100,2.879,1.032

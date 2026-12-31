@@ -1,0 +1,14 @@
+Table 4: Robustness Checks,,,,
+Variables,(1) Cohort FE,(2) Duration FE,(3) CESD-8 (z-score),(4) CEM
+XQ,0.111*,0.120**,0.030**,0.102*
+,(0.058),(0.058),(0.015),(0.062)
+Constant,4.460***,4.415***,−0.249***,4.290***
+,(0.271),(0.259),(0.041),(0.183)
+Controls,Yes,Yes,Yes,Yes
+Year FE,Yes,Yes,Yes,Yes
+Province FE,Yes,Yes,Yes,Yes
+Marriage cohort FE,Yes,No,No,No
+Duration FE,No,Yes,No,No
+Cluster by couple,Yes,Yes,Yes,Yes
+Observations,"27,930","28,490","28,490","28,474"
+R²,0.142,0.144,0.141,0.148

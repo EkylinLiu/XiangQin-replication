@@ -1,0 +1,9 @@
+Table A1: Covariate Balance Before and After Matching,,,,,,
+,Before matching,,,After matching,,
+Variables,XQ,Non-XQ,Bias (%),XQ,Non-XQ,Bias (%)
+Female,0.484,0.489,−0.916,0.477,0.477,0.000
+CESD-8,4.937,4.864,2.101,4.872,4.794,2.222
+Age,25.511,25.331,3.323,25.335,25.564,−4.219
+Urban,0.511,0.565,−10.730,0.518,0.520,−0.415
+High school or above,0.587,0.731,−30.530,0.596,0.604,−1.537
+Family size,3.717,3.275,20.697,3.642,3.643,−0.050
